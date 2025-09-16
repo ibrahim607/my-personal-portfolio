@@ -1,12 +1,15 @@
-# React + Vite
+# My Portfolio
+## About
+Welcome to my personal portfolio website. This project showcases my skills, projects, and professional experience as a developer.
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## Features
+Project Showcase: A detailed view of my key projects.
 
-Currently, two official plugins are available:
+## About Me: A summary of my professional background and skills.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Technologies Used
+Front-End: (e.g., React, Next.js, HTML, CSS, JavaScript)
 
-## Expanding the ESLint configuration
+Styling: (e.g., Tailwind CSS, Sass)
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Deployment: (e.g., Vercel, Netlify, GitHub Pages)
